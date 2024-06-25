@@ -2,7 +2,7 @@
 
 В данном репозитории представлен набор OpenSC-тестов для тестирования устройств [Rutoken ECP](https://www.rutoken.ru/products/all/) на операционных системах Windows и Linux. Для тестирования используется python-библиотека pytest.
 
-# Перечень тестов
+## Перечень тестов
 
 - Тест расшифрования: `test_decryption.py`;
 - Тест подписи: `test_sign.py`;
@@ -10,25 +10,25 @@
 - Тест работы с сертификатами: `test_work_with_certificates.py`;
 - Тест ГОСТа: `test_GOST.py`.
 
-# Запуск тестов
+## Запуск тестов
 
 1. Установите [OpenSC](https://github.com/OpenSC/OpenSC) и [OpenSSL](https://github.com/openssl/openssl).
 2. Для операционной системы Linux понадобится библиотека [librtpkcs11ecp.so](https://www.rutoken.ru/support/download/pkcs/).
 3. Установка всех необходимых python библиотек (в том числе pytest)
     
-    ```bash
+    ```shell
     Rutoken-OpenSC-Autotest> pip install -r requirements.txt
     ```
     
 4. Запуск всех тестов
     
-    ```bash
+    ```shell
     Rutoken-OpenSC-Autotest> cd tests
     Rutoken-OpenSC-Autotest\tests> pytest
     ```
     
 
-# Справка
+## Справка
 
 ### Особенность использования библиотек c `pkcs11-tool` в тестах
 
